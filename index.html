@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>TEMPLUX | المتجر</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">T</span><span>TEMPLUX</span></a>
+    <button class="cart-button" id="open-cart">السلة <span id="cart-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">TEMPLUX STORE</p>
+      <h1>تسوّق بسهولة،<br><span>وادفع محلياً</span></h1>
+      <p class="hero-copy">منتجات رقمية ومادية في مكان واحد. اختر منتجاتك وأرسل طلبك مباشرة.</p>
+      <a class="gold-button" href="#products">تصفح المنتجات</a>
+    </section>
+
+    <section class="trust-row">
+      <div><strong>MRU</strong><small>الأسعار بالأوقية</small></div>
+      <div><strong>محلي</strong><small>وسائل دفع موريتانية</small></div>
+      <div><strong>مباشر</strong><small>تأكيد الطلب عبر واتساب</small></div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading">
+        <div><p class="eyebrow">اكتشف المتجر</p><h2>منتجاتنا</h2></div>
+        <div class="filters">
+          <button class="filter active" data-filter="all">الكل</button>
+          <button class="filter" data-filter="digital">رقمية</button>
+          <button class="filter" data-filter="physical">مادية</button>
+        </div>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+  </main>
+
+  <footer><span class="footer-brand">TEMPLUX</span><p>متجرك، أقرب إليك.</p><small>© <span id="year"></span> TEMPLUX</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="cart-panel" aria-label="سلة المشتريات">
+    <div class="panel-heading"><h2>سلة المشتريات</h2><button id="close-cart" class="close-button">✕</button></div>
+    <div id="cart-items" class="cart-items"><p class="empty">السلة فارغة حالياً.</p></div>
+    <div class="cart-total"><span>المجموع</span><strong id="cart-total">0 MRU</strong></div>
+    <form id="checkout-form">
+      <label>الاسم الكامل<input id="customer-name" required placeholder="اسمك"></label>
+      <label>رقم الهاتف / واتساب<input id="customer-phone" required inputmode="tel" placeholder="رقمك مع مفتاح الدولة"></label>
+      <label>طريقة الدفع
+        <select id="payment-method" required>
+          <option value="">اختر طريقة الدفع</option>
+          <option>بنكيلي Bankily</option>
+          <option>مصرفي Masrivi</option>
+          <option>السداد Sedad</option>
+          <option>كليك Click</option>
+          <option>الدفع عند الاستلام (للطلبات المادية فقط)</option>
+        </select>
+      </label>
+      <p class="payment-note">بعد إرسال الطلب ستتواصل معك إدارة المتجر لتأكيد المبلغ وطريقة الدفع. الدفع المحلي هنا يدوي وليس بوابة دفع آلية.</p>
+      <button class="gold-button full" type="submit">إرسال الطلب عبر واتساب</button>
+    </form>
+  </aside>
+  <script src="app.js"></script>
+</body>
+</html>
